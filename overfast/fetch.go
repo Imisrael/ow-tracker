@@ -22,6 +22,8 @@ var Players = []string{IZZY, MIKEQ, GEORGE}
 var GameModes = []string{"competitive", "quickplay"}
 var Platforms = []string{"console", "pc"}
 
+var client = &http.Client{Timeout: 30 * time.Second}
+
 func Fetch(player, gameMode, platform string) ([]byte, error) {
 	urlSuffix := "/players/" + player + "?game_mode=" + gameMode + "&platform=" + platform
 
@@ -30,12 +32,16 @@ func Fetch(player, gameMode, platform string) ([]byte, error) {
 		return nil, err
 	}
 
-	client := &http.Client{}
 	resp, err := client.Do(req)
 	if err != nil {
 		return nil, err
 	}
 	defer resp.Body.Close()
+
+	if resp.StatusCode != http.StatusOK {
+		snippet, _ := io.ReadAll(io.LimitReader(resp.Body, 512))
+		return nil, fmt.Errorf("status %d for %s (%s): %s", resp.StatusCode, player, gameMode, snippet)
+	}
 
 	return io.ReadAll(resp.Body)
 }
