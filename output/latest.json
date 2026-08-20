@@ -1,0 +1,1322 @@
+[
+  {
+    "battletag": "FISTLORDE-1745",
+    "username": "FISTLORDE",
+    "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4d95b8dfcaee3892d50c12482755bb26e6b5e5105579641da0b33024e2fcf655.png",
+    "title": "Stalwart Hero",
+    "endorsement": 3,
+    "gamemode": "competitive",
+    "snapshot_date": "2026-08-20",
+    "total_time_sec": 7333,
+    "total_games_played": 10,
+    "total_games_won": 6,
+    "total_win_pct": 60,
+    "heroes": [
+      {
+        "hero": "genji",
+        "time_played_sec": 4737,
+        "games_played": 7,
+        "games_won": 4,
+        "win_pct": 57.14285714285714,
+        "elims_per_life": 2.11,
+        "deaths_per_10_min": 7.22,
+        "playtime_share": 64.59839083594709
+      },
+      {
+        "hero": "ashe",
+        "time_played_sec": 1900,
+        "games_played": 2,
+        "games_won": 1,
+        "win_pct": 50,
+        "elims_per_life": 5.83,
+        "deaths_per_10_min": 3.79,
+        "playtime_share": 25.910268648574935
+      },
+      {
+        "hero": "soldier-76",
+        "time_played_sec": 372,
+        "games_played": 0,
+        "games_won": 0,
+        "win_pct": 0,
+        "elims_per_life": 4,
+        "deaths_per_10_min": 3.22,
+        "playtime_share": 5.072957861720987
+      },
+      {
+        "hero": "cassidy",
+        "time_played_sec": 323,
+        "games_played": 0,
+        "games_won": 0,
+        "win_pct": 0,
+        "elims_per_life": 0.2,
+        "deaths_per_10_min": 9.3,
+        "playtime_share": 4.404745670257739
+      }
+    ]
+  },
+  {
+    "battletag": "IzzyReal-11893",
+    "username": "IzzyReal",
+    "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/3713333f8aea45ec0d641bc21346152e1fdde6798f88743732c1df2346f0b183.png",
+    "title": "Puddle Stomper",
+    "endorsement": 4,
+    "gamemode": "competitive",
+    "snapshot_date": "2026-08-20",
+    "total_time_sec": 1930,
+    "total_games_played": 3,
+    "total_games_won": 1,
+    "total_win_pct": 33.33333333333333,
+    "heroes": [
+      {
+        "hero": "sojourn",
+        "time_played_sec": 1142,
+        "games_played": 2,
+        "games_won": 1,
+        "win_pct": 50,
+        "elims_per_life": 2.56,
+        "deaths_per_10_min": 8.41,
+        "playtime_share": 59.17098445595855
+      },
+      {
+        "hero": "illari",
+        "time_played_sec": 359,
+        "games_played": 1,
+        "games_won": 0,
+        "win_pct": 0,
+        "elims_per_life": 1.4,
+        "deaths_per_10_min": 8.36,
+        "playtime_share": 18.60103626943005
+      }
+    ]
+  },
+  {
+    "battletag": "MQniverse-1459",
+    "username": "MQniverse",
+    "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/6df23f816c216096af3821bab88439a3e96d5529d0a0d6065c3d36a3682694d7.png",
+    "title": "Double Agent",
+    "endorsement": 4,
+    "gamemode": "competitive",
+    "snapshot_date": "2026-08-20",
+    "total_time_sec": 1930,
+    "total_games_played": 3,
+    "total_games_won": 1,
+    "total_win_pct": 33.33333333333333,
+    "heroes": [
+      {
+        "hero": "mei",
+        "time_played_sec": 623,
+        "games_played": 1,
+        "games_won": 0,
+        "win_pct": 0,
+        "elims_per_life": 2.14,
+        "deaths_per_10_min": 6.74,
+        "playtime_share": 32.27979274611399
+      },
+      {
+        "hero": "tracer",
+        "time_played_sec": 565,
+        "games_played": 1,
+        "games_won": 1,
+        "win_pct": 100,
+        "elims_per_life": 4,
+        "deaths_per_10_min": 6.37,
+        "playtime_share": 29.274611398963728
+      },
+      {
+        "hero": "sojourn",
+        "time_played_sec": 325,
+        "games_played": 1,
+        "games_won": 0,
+        "win_pct": 0,
+        "elims_per_life": 3.5,
+        "deaths_per_10_min": 3.7,
+        "playtime_share": 16.83937823834197
+      }
+    ]
+  },
+  {
+    "battletag": "FISTLORDE-1745",
+    "username": "FISTLORDE",
+    "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/4d95b8dfcaee3892d50c12482755bb26e6b5e5105579641da0b33024e2fcf655.png",
+    "title": "Stalwart Hero",
+    "endorsement": 3,
+    "gamemode": "quickplay",
+    "snapshot_date": "2026-08-20",
+    "total_time_sec": 587328,
+    "total_games_played": 1213,
+    "total_games_won": 645,
+    "total_win_pct": 53.17394888705689,
+    "heroes": [
+      {
+        "hero": "wrecking-ball",
+        "time_played_sec": 238174,
+        "games_played": 481,
+        "games_won": 264,
+        "win_pct": 54.88565488565489,
+        "elims_per_life": 2.8,
+        "deaths_per_10_min": 5.64,
+        "playtime_share": 40.552127601612725
+      },
+      {
+        "hero": "zarya",
+        "time_played_sec": 47595,
+        "games_played": 99,
+        "games_won": 55,
+        "win_pct": 55.55555555555556,
+        "elims_per_life": 2.61,
+        "deaths_per_10_min": 7.19,
+        "playtime_share": 8.10364906832298
+      },
+      {
+        "hero": "mei",
+        "time_played_sec": 47484,
+        "games_played": 100,
+        "games_won": 55,
+        "win_pct": 55.00000000000001,
+        "elims_per_life": 2.01,
+        "deaths_per_10_min": 7.23,
+        "playtime_share": 8.084749918273944
+      },
+      {
+        "hero": "tracer",
+        "time_played_sec": 38919,
+        "games_played": 85,
+        "games_won": 49,
+        "win_pct": 57.647058823529406,
+        "elims_per_life": 2.36,
+        "deaths_per_10_min": 7.86,
+        "playtime_share": 6.626450637463223
+      },
+      {
+        "hero": "cassidy",
+        "time_played_sec": 33168,
+        "games_played": 67,
+        "games_won": 27,
+        "win_pct": 40.298507462686565,
+        "elims_per_life": 1.46,
+        "deaths_per_10_min": 9.37,
+        "playtime_share": 5.6472703497875125
+      },
+      {
+        "hero": "reinhardt",
+        "time_played_sec": 22516,
+        "games_played": 52,
+        "games_won": 28,
+        "win_pct": 53.84615384615385,
+        "elims_per_life": 1.24,
+        "deaths_per_10_min": 8.29,
+        "playtime_share": 3.833632995532309
+      },
+      {
+        "hero": "junkrat",
+        "time_played_sec": 21310,
+        "games_played": 40,
+        "games_won": 19,
+        "win_pct": 47.5,
+        "elims_per_life": 1.42,
+        "deaths_per_10_min": 8.47,
+        "playtime_share": 3.6282962841887327
+      },
+      {
+        "hero": "bastion",
+        "time_played_sec": 19291,
+        "games_played": 42,
+        "games_won": 21,
+        "win_pct": 50,
+        "elims_per_life": 2.25,
+        "deaths_per_10_min": 8.15,
+        "playtime_share": 3.2845360684319496
+      },
+      {
+        "hero": "torbjorn",
+        "time_played_sec": 17908,
+        "games_played": 40,
+        "games_won": 24,
+        "win_pct": 60,
+        "elims_per_life": 3.05,
+        "deaths_per_10_min": 6.63,
+        "playtime_share": 3.0490628745777486
+      },
+      {
+        "hero": "reaper",
+        "time_played_sec": 15846,
+        "games_played": 37,
+        "games_won": 21,
+        "win_pct": 56.75675675675676,
+        "elims_per_life": 1.72,
+        "deaths_per_10_min": 9.54,
+        "playtime_share": 2.697981366459627
+      },
+      {
+        "hero": "genji",
+        "time_played_sec": 10305,
+        "games_played": 21,
+        "games_won": 10,
+        "win_pct": 47.61904761904761,
+        "elims_per_life": 2.47,
+        "deaths_per_10_min": 6.64,
+        "playtime_share": 1.7545562275253352
+      },
+      {
+        "hero": "soldier-76",
+        "time_played_sec": 8078,
+        "games_played": 16,
+        "games_won": 8,
+        "win_pct": 50,
+        "elims_per_life": 2.11,
+        "deaths_per_10_min": 8.32,
+        "playtime_share": 1.375381388253242
+      },
+      {
+        "hero": "roadhog",
+        "time_played_sec": 7665,
+        "games_played": 16,
+        "games_won": 7,
+        "win_pct": 43.75,
+        "elims_per_life": 2.56,
+        "deaths_per_10_min": 7.12,
+        "playtime_share": 1.3050629290617848
+      },
+      {
+        "hero": "baptiste",
+        "time_played_sec": 6927,
+        "games_played": 13,
+        "games_won": 4,
+        "win_pct": 30.76923076923077,
+        "elims_per_life": 2.25,
+        "deaths_per_10_min": 4.94,
+        "playtime_share": 1.1794091206276562
+      },
+      {
+        "hero": "brigitte",
+        "time_played_sec": 6521,
+        "games_played": 12,
+        "games_won": 7,
+        "win_pct": 58.333333333333336,
+        "elims_per_life": 2.31,
+        "deaths_per_10_min": 6.9,
+        "playtime_share": 1.1102824997275798
+      },
+      {
+        "hero": "winston",
+        "time_played_sec": 6484,
+        "games_played": 12,
+        "games_won": 6,
+        "win_pct": 50,
+        "elims_per_life": 2.75,
+        "deaths_per_10_min": 7.13,
+        "playtime_share": 1.1039827830445679
+      },
+      {
+        "hero": "zenyatta",
+        "time_played_sec": 5609,
+        "games_played": 11,
+        "games_won": 5,
+        "win_pct": 45.45454545454545,
+        "elims_per_life": 1.47,
+        "deaths_per_10_min": 8.34,
+        "playtime_share": 0.9550029966219897
+      },
+      {
+        "hero": "ana",
+        "time_played_sec": 5426,
+        "games_played": 10,
+        "games_won": 4,
+        "win_pct": 40,
+        "elims_per_life": 1.22,
+        "deaths_per_10_min": 7.41,
+        "playtime_share": 0.9238449384330392
+      },
+      {
+        "hero": "dva",
+        "time_played_sec": 4814,
+        "games_played": 11,
+        "games_won": 5,
+        "win_pct": 45.45454545454545,
+        "elims_per_life": 2.98,
+        "deaths_per_10_min": 5.98,
+        "playtime_share": 0.8196442192437616
+      },
+      {
+        "hero": "hanzo",
+        "time_played_sec": 4083,
+        "games_played": 9,
+        "games_won": 4,
+        "win_pct": 44.44444444444444,
+        "elims_per_life": 1.03,
+        "deaths_per_10_min": 10.43,
+        "playtime_share": 0.6951822491010134
+      },
+      {
+        "hero": "widowmaker",
+        "time_played_sec": 4044,
+        "games_played": 9,
+        "games_won": 3,
+        "win_pct": 33.33333333333333,
+        "elims_per_life": 1.51,
+        "deaths_per_10_min": 7.27,
+        "playtime_share": 0.6885420071918928
+      },
+      {
+        "hero": "lucio",
+        "time_played_sec": 2780,
+        "games_played": 6,
+        "games_won": 1,
+        "win_pct": 16.666666666666664,
+        "elims_per_life": 1.11,
+        "deaths_per_10_min": 8.2,
+        "playtime_share": 0.4733300642911627
+      },
+      {
+        "hero": "kiriko",
+        "time_played_sec": 2718,
+        "games_played": 6,
+        "games_won": 5,
+        "win_pct": 83.33333333333334,
+        "elims_per_life": 1.79,
+        "deaths_per_10_min": 4.19,
+        "playtime_share": 0.46277378228179145
+      },
+      {
+        "hero": "ashe",
+        "time_played_sec": 2401,
+        "games_played": 5,
+        "games_won": 2,
+        "win_pct": 40,
+        "elims_per_life": 3.04,
+        "deaths_per_10_min": 6.75,
+        "playtime_share": 0.40880053394355453
+      },
+      {
+        "hero": "pharah",
+        "time_played_sec": 2219,
+        "games_played": 4,
+        "games_won": 3,
+        "win_pct": 75,
+        "elims_per_life": 1.33,
+        "deaths_per_10_min": 9.73,
+        "playtime_share": 0.3778127383676583
+      },
+      {
+        "hero": "mercy",
+        "time_played_sec": 1324,
+        "games_played": 3,
+        "games_won": 2,
+        "win_pct": 66.66666666666666,
+        "elims_per_life": 0.26,
+        "deaths_per_10_min": 8.61,
+        "playtime_share": 0.22542769968399262
+      },
+      {
+        "hero": "orisa",
+        "time_played_sec": 1115,
+        "games_played": 3,
+        "games_won": 1,
+        "win_pct": 33.33333333333333,
+        "elims_per_life": 2.78,
+        "deaths_per_10_min": 4.84,
+        "playtime_share": 0.1898428135556282
+      },
+      {
+        "hero": "sombra",
+        "time_played_sec": 894,
+        "games_played": 1,
+        "games_won": 1,
+        "win_pct": 100,
+        "elims_per_life": 0.63,
+        "deaths_per_10_min": 12.75,
+        "playtime_share": 0.15221477607061132
+      },
+      {
+        "hero": "symmetra",
+        "time_played_sec": 872,
+        "games_played": 2,
+        "games_won": 1,
+        "win_pct": 50,
+        "elims_per_life": 0.93,
+        "deaths_per_10_min": 10.32,
+        "playtime_share": 0.14846899858341506
+      },
+      {
+        "hero": "moira",
+        "time_played_sec": 410,
+        "games_played": 1,
+        "games_won": 0,
+        "win_pct": 0,
+        "elims_per_life": 8.5,
+        "deaths_per_10_min": 2.93,
+        "playtime_share": 0.06980767135229378
+      }
+    ]
+  },
+  {
+    "battletag": "MQniverse-1459",
+    "username": "MQniverse",
+    "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/6df23f816c216096af3821bab88439a3e96d5529d0a0d6065c3d36a3682694d7.png",
+    "title": "Double Agent",
+    "endorsement": 4,
+    "gamemode": "quickplay",
+    "snapshot_date": "2026-08-20",
+    "total_time_sec": 434706,
+    "total_games_played": 879,
+    "total_games_won": 496,
+    "total_win_pct": 56.42775881683731,
+    "heroes": [
+      {
+        "hero": "lucio",
+        "time_played_sec": 41573,
+        "games_played": 91,
+        "games_won": 50,
+        "win_pct": 54.94505494505495,
+        "elims_per_life": 1.76,
+        "deaths_per_10_min": 7,
+        "playtime_share": 9.563475084309855
+      },
+      {
+        "hero": "baptiste",
+        "time_played_sec": 36625,
+        "games_played": 74,
+        "games_won": 37,
+        "win_pct": 50,
+        "elims_per_life": 2.43,
+        "deaths_per_10_min": 6.44,
+        "playtime_share": 8.425234526323539
+      },
+      {
+        "hero": "zenyatta",
+        "time_played_sec": 35870,
+        "games_played": 76,
+        "games_won": 48,
+        "win_pct": 63.1578947368421,
+        "elims_per_life": 2.66,
+        "deaths_per_10_min": 6.29,
+        "playtime_share": 8.251553923801373
+      },
+      {
+        "hero": "ana",
+        "time_played_sec": 33214,
+        "games_played": 65,
+        "games_won": 29,
+        "win_pct": 44.61538461538462,
+        "elims_per_life": 1.41,
+        "deaths_per_10_min": 6.56,
+        "playtime_share": 7.640566267776381
+      },
+      {
+        "hero": "soldier-76",
+        "time_played_sec": 25146,
+        "games_played": 59,
+        "games_won": 40,
+        "win_pct": 67.79661016949152,
+        "elims_per_life": 2.79,
+        "deaths_per_10_min": 8.38,
+        "playtime_share": 5.784599246387214
+      },
+      {
+        "hero": "zarya",
+        "time_played_sec": 22391,
+        "games_played": 44,
+        "games_won": 23,
+        "win_pct": 52.27272727272727,
+        "elims_per_life": 3.17,
+        "deaths_per_10_min": 6.06,
+        "playtime_share": 5.15083757758117
+      },
+      {
+        "hero": "moira",
+        "time_played_sec": 21040,
+        "games_played": 42,
+        "games_won": 21,
+        "win_pct": 50,
+        "elims_per_life": 3.56,
+        "deaths_per_10_min": 5.79,
+        "playtime_share": 4.840052817306409
+      },
+      {
+        "hero": "kiriko",
+        "time_played_sec": 15886,
+        "games_played": 31,
+        "games_won": 19,
+        "win_pct": 61.29032258064516,
+        "elims_per_life": 1.94,
+        "deaths_per_10_min": 5.97,
+        "playtime_share": 3.654423909492853
+      },
+      {
+        "hero": "dva",
+        "time_played_sec": 12065,
+        "games_played": 23,
+        "games_won": 11,
+        "win_pct": 47.82608695652174,
+        "elims_per_life": 4.23,
+        "deaths_per_10_min": 5.02,
+        "playtime_share": 2.7754390323575016
+      },
+      {
+        "hero": "ramattra",
+        "time_played_sec": 11776,
+        "games_played": 22,
+        "games_won": 16,
+        "win_pct": 72.72727272727273,
+        "elims_per_life": 3.84,
+        "deaths_per_10_min": 5.76,
+        "playtime_share": 2.708957318279481
+      },
+      {
+        "hero": "cassidy",
+        "time_played_sec": 11734,
+        "games_played": 23,
+        "games_won": 15,
+        "win_pct": 65.21739130434783,
+        "elims_per_life": 2.56,
+        "deaths_per_10_min": 7.26,
+        "playtime_share": 2.6992956158875194
+      },
+      {
+        "hero": "sojourn",
+        "time_played_sec": 9899,
+        "games_played": 18,
+        "games_won": 12,
+        "win_pct": 66.66666666666666,
+        "elims_per_life": 3.09,
+        "deaths_per_10_min": 6.49,
+        "playtime_share": 2.2771712375720603
+      },
+      {
+        "hero": "symmetra",
+        "time_played_sec": 9757,
+        "games_played": 20,
+        "games_won": 11,
+        "win_pct": 55.00000000000001,
+        "elims_per_life": 2.36,
+        "deaths_per_10_min": 6.64,
+        "playtime_share": 2.2445054818659047
+      },
+      {
+        "hero": "reinhardt",
+        "time_played_sec": 8826,
+        "games_played": 17,
+        "games_won": 11,
+        "win_pct": 64.70588235294117,
+        "elims_per_life": 1.14,
+        "deaths_per_10_min": 8.29,
+        "playtime_share": 2.030337745510759
+      },
+      {
+        "hero": "mei",
+        "time_played_sec": 8522,
+        "games_played": 18,
+        "games_won": 13,
+        "win_pct": 72.22222222222221,
+        "elims_per_life": 3.12,
+        "deaths_per_10_min": 5.84,
+        "playtime_share": 1.9604054234356092
+      },
+      {
+        "hero": "orisa",
+        "time_played_sec": 8383,
+        "games_played": 15,
+        "games_won": 9,
+        "win_pct": 60,
+        "elims_per_life": 2.79,
+        "deaths_per_10_min": 7.3,
+        "playtime_share": 1.9284297893288795
+      },
+      {
+        "hero": "brigitte",
+        "time_played_sec": 7857,
+        "games_played": 14,
+        "games_won": 6,
+        "win_pct": 42.857142857142854,
+        "elims_per_life": 1.49,
+        "deaths_per_10_min": 7.71,
+        "playtime_share": 1.8074284688962197
+      },
+      {
+        "hero": "mercy",
+        "time_played_sec": 7561,
+        "games_played": 16,
+        "games_won": 11,
+        "win_pct": 68.75,
+        "elims_per_life": 0.32,
+        "deaths_per_10_min": 5.71,
+        "playtime_share": 1.7393364710862054
+      },
+      {
+        "hero": "tracer",
+        "time_played_sec": 7293,
+        "games_played": 15,
+        "games_won": 8,
+        "win_pct": 53.333333333333336,
+        "elims_per_life": 2.52,
+        "deaths_per_10_min": 7.57,
+        "playtime_share": 1.6776856082041653
+      },
+      {
+        "hero": "roadhog",
+        "time_played_sec": 7040,
+        "games_played": 14,
+        "games_won": 4,
+        "win_pct": 28.57142857142857,
+        "elims_per_life": 1.97,
+        "deaths_per_10_min": 7.93,
+        "playtime_share": 1.6194853533192548
+      },
+      {
+        "hero": "ashe",
+        "time_played_sec": 6874,
+        "games_played": 14,
+        "games_won": 10,
+        "win_pct": 71.42857142857143,
+        "elims_per_life": 3.46,
+        "deaths_per_10_min": 6.2,
+        "playtime_share": 1.5812986248176928
+      },
+      {
+        "hero": "hazard",
+        "time_played_sec": 6691,
+        "games_played": 12,
+        "games_won": 6,
+        "win_pct": 50,
+        "elims_per_life": 2.78,
+        "deaths_per_10_min": 6.91,
+        "playtime_share": 1.539201207252718
+      },
+      {
+        "hero": "winston",
+        "time_played_sec": 5851,
+        "games_played": 11,
+        "games_won": 5,
+        "win_pct": 45.45454545454545,
+        "elims_per_life": 2.84,
+        "deaths_per_10_min": 6.87,
+        "playtime_share": 1.3459671594134885
+      },
+      {
+        "hero": "junker-queen",
+        "time_played_sec": 5772,
+        "games_played": 10,
+        "games_won": 5,
+        "win_pct": 50,
+        "elims_per_life": 4.07,
+        "deaths_per_10_min": 5.61,
+        "playtime_share": 1.3277939572952753
+      },
+      {
+        "hero": "sigma",
+        "time_played_sec": 5476,
+        "games_played": 10,
+        "games_won": 6,
+        "win_pct": 60,
+        "elims_per_life": 2.57,
+        "deaths_per_10_min": 6.14,
+        "playtime_share": 1.2597019594852612
+      },
+      {
+        "hero": "illari",
+        "time_played_sec": 5449,
+        "games_played": 10,
+        "games_won": 8,
+        "win_pct": 80,
+        "elims_per_life": 2.44,
+        "deaths_per_10_min": 6.94,
+        "playtime_share": 1.253490865090429
+      },
+      {
+        "hero": "doomfist",
+        "time_played_sec": 5016,
+        "games_played": 10,
+        "games_won": 4,
+        "win_pct": 40,
+        "elims_per_life": 2.2,
+        "deaths_per_10_min": 7.3,
+        "playtime_share": 1.1538833142399691
+      },
+      {
+        "hero": "bastion",
+        "time_played_sec": 4856,
+        "games_played": 10,
+        "games_won": 6,
+        "win_pct": 60,
+        "elims_per_life": 3.16,
+        "deaths_per_10_min": 7.78,
+        "playtime_share": 1.1170768289372588
+      },
+      {
+        "hero": "lifeweaver",
+        "time_played_sec": 4150,
+        "games_played": 8,
+        "games_won": 6,
+        "win_pct": 75,
+        "elims_per_life": 3.06,
+        "deaths_per_10_min": 5.06,
+        "playtime_share": 0.9546682125390494
+      },
+      {
+        "hero": "domina",
+        "time_played_sec": 3908,
+        "games_played": 9,
+        "games_won": 5,
+        "win_pct": 55.55555555555556,
+        "elims_per_life": 4.17,
+        "deaths_per_10_min": 5.37,
+        "playtime_share": 0.8989984035187001
+      },
+      {
+        "hero": "wuyang",
+        "time_played_sec": 3876,
+        "games_played": 8,
+        "games_won": 6,
+        "win_pct": 75,
+        "elims_per_life": 2.3,
+        "deaths_per_10_min": 6.81,
+        "playtime_share": 0.8916371064581579
+      },
+      {
+        "hero": "mizuki",
+        "time_played_sec": 3624,
+        "games_played": 7,
+        "games_won": 3,
+        "win_pct": 42.857142857142854,
+        "elims_per_life": 1.98,
+        "deaths_per_10_min": 6.79,
+        "playtime_share": 0.8336668921063892
+      },
+      {
+        "hero": "mauga",
+        "time_played_sec": 2911,
+        "games_played": 6,
+        "games_won": 3,
+        "win_pct": 50,
+        "elims_per_life": 2.97,
+        "deaths_per_10_min": 7.21,
+        "playtime_share": 0.6696479919761862
+      },
+      {
+        "hero": "echo",
+        "time_played_sec": 2820,
+        "games_played": 5,
+        "games_won": 1,
+        "win_pct": 20,
+        "elims_per_life": 2.31,
+        "deaths_per_10_min": 8.3,
+        "playtime_share": 0.6487143034602697
+      },
+      {
+        "hero": "sombra",
+        "time_played_sec": 2360,
+        "games_played": 4,
+        "games_won": 4,
+        "win_pct": 100,
+        "elims_per_life": 2.73,
+        "deaths_per_10_min": 7.63,
+        "playtime_share": 0.5428956582149775
+      },
+      {
+        "hero": "hanzo",
+        "time_played_sec": 2257,
+        "games_played": 6,
+        "games_won": 3,
+        "win_pct": 50,
+        "elims_per_life": 2.2,
+        "deaths_per_10_min": 7.98,
+        "playtime_share": 0.5192014833013577
+      },
+      {
+        "hero": "wrecking-ball",
+        "time_played_sec": 2202,
+        "games_played": 4,
+        "games_won": 1,
+        "win_pct": 25,
+        "elims_per_life": 3.38,
+        "deaths_per_10_min": 6.54,
+        "playtime_share": 0.506549253978551
+      },
+      {
+        "hero": "venture",
+        "time_played_sec": 2190,
+        "games_played": 4,
+        "games_won": 3,
+        "win_pct": 75,
+        "elims_per_life": 3.15,
+        "deaths_per_10_min": 5.48,
+        "playtime_share": 0.5037887675808478
+      },
+      {
+        "hero": "junkrat",
+        "time_played_sec": 2188,
+        "games_played": 5,
+        "games_won": 1,
+        "win_pct": 20,
+        "elims_per_life": 1.49,
+        "deaths_per_10_min": 10.15,
+        "playtime_share": 0.5033286865145639
+      },
+      {
+        "hero": "emre",
+        "time_played_sec": 2165,
+        "games_played": 4,
+        "games_won": 2,
+        "win_pct": 50,
+        "elims_per_life": 3.71,
+        "deaths_per_10_min": 6.65,
+        "playtime_share": 0.4980377542522993
+      },
+      {
+        "hero": "torbjorn",
+        "time_played_sec": 2102,
+        "games_played": 5,
+        "games_won": 2,
+        "win_pct": 40,
+        "elims_per_life": 2.67,
+        "deaths_per_10_min": 6.85,
+        "playtime_share": 0.4835452006643571
+      },
+      {
+        "hero": "juno",
+        "time_played_sec": 2092,
+        "games_played": 4,
+        "games_won": 1,
+        "win_pct": 25,
+        "elims_per_life": 2.37,
+        "deaths_per_10_min": 5.45,
+        "playtime_share": 0.4812447953329376
+      },
+      {
+        "hero": "pharah",
+        "time_played_sec": 2066,
+        "games_played": 6,
+        "games_won": 3,
+        "win_pct": 50,
+        "elims_per_life": 2.71,
+        "deaths_per_10_min": 6.1,
+        "playtime_share": 0.4752637414712472
+      },
+      {
+        "hero": "anran",
+        "time_played_sec": 1992,
+        "games_played": 4,
+        "games_won": 4,
+        "win_pct": 100,
+        "elims_per_life": 1.69,
+        "deaths_per_10_min": 9.64,
+        "playtime_share": 0.4582407420187437
+      },
+      {
+        "hero": "genji",
+        "time_played_sec": 966,
+        "games_played": 2,
+        "games_won": 1,
+        "win_pct": 50,
+        "elims_per_life": 0.95,
+        "deaths_per_10_min": 11.8,
+        "playtime_share": 0.22221915501511366
+      },
+      {
+        "hero": "reaper",
+        "time_played_sec": 847,
+        "games_played": 3,
+        "games_won": 2,
+        "win_pct": 66.66666666666666,
+        "elims_per_life": 3.5,
+        "deaths_per_10_min": 7.08,
+        "playtime_share": 0.19484433157122286
+      },
+      {
+        "hero": "dmon",
+        "time_played_sec": 815,
+        "games_played": 1,
+        "games_won": 0,
+        "win_pct": 0,
+        "elims_per_life": 1.3,
+        "deaths_per_10_min": 7.36,
+        "playtime_share": 0.18748303451068077
+      },
+      {
+        "hero": "shion",
+        "time_played_sec": 550,
+        "games_played": 1,
+        "games_won": 0,
+        "win_pct": 0,
+        "elims_per_life": 1.5,
+        "deaths_per_10_min": 8.72,
+        "playtime_share": 0.1265222932280668
+      }
+    ]
+  },
+  {
+    "battletag": "IzzyReal-11893",
+    "username": "IzzyReal",
+    "avatar": "https://d15f34w2p8l1cc.cloudfront.net/overwatch/3713333f8aea45ec0d641bc21346152e1fdde6798f88743732c1df2346f0b183.png",
+    "title": "Puddle Stomper",
+    "endorsement": 4,
+    "gamemode": "quickplay",
+    "snapshot_date": "2026-08-20",
+    "total_time_sec": 240260,
+    "total_games_played": 477,
+    "total_games_won": 249,
+    "total_win_pct": 52.20125786163522,
+    "heroes": [
+      {
+        "hero": "lucio",
+        "time_played_sec": 53723,
+        "games_played": 111,
+        "games_won": 64,
+        "win_pct": 57.65765765765766,
+        "elims_per_life": 1.67,
+        "deaths_per_10_min": 7.72,
+        "playtime_share": 22.360359610422044
+      },
+      {
+        "hero": "venture",
+        "time_played_sec": 28173,
+        "games_played": 52,
+        "games_won": 28,
+        "win_pct": 53.84615384615385,
+        "elims_per_life": 1.72,
+        "deaths_per_10_min": 9.01,
+        "playtime_share": 11.726046782652128
+      },
+      {
+        "hero": "pharah",
+        "time_played_sec": 19542,
+        "games_played": 41,
+        "games_won": 23,
+        "win_pct": 56.09756097560976,
+        "elims_per_life": 2.07,
+        "deaths_per_10_min": 9.18,
+        "playtime_share": 8.133688504120535
+      },
+      {
+        "hero": "juno",
+        "time_played_sec": 16883,
+        "games_played": 35,
+        "games_won": 19,
+        "win_pct": 54.285714285714285,
+        "elims_per_life": 1.6,
+        "deaths_per_10_min": 7.64,
+        "playtime_share": 7.026970781653209
+      },
+      {
+        "hero": "zenyatta",
+        "time_played_sec": 16086,
+        "games_played": 31,
+        "games_won": 11,
+        "win_pct": 35.483870967741936,
+        "elims_per_life": 1.48,
+        "deaths_per_10_min": 7.53,
+        "playtime_share": 6.695246815949388
+      },
+      {
+        "hero": "mizuki",
+        "time_played_sec": 11973,
+        "games_played": 23,
+        "games_won": 9,
+        "win_pct": 39.130434782608695,
+        "elims_per_life": 1.01,
+        "deaths_per_10_min": 8.92,
+        "playtime_share": 4.983351369349871
+      },
+      {
+        "hero": "brigitte",
+        "time_played_sec": 10579,
+        "games_played": 21,
+        "games_won": 7,
+        "win_pct": 33.33333333333333,
+        "elims_per_life": 1.18,
+        "deaths_per_10_min": 9.58,
+        "playtime_share": 4.403146591192875
+      },
+      {
+        "hero": "kiriko",
+        "time_played_sec": 9152,
+        "games_played": 19,
+        "games_won": 8,
+        "win_pct": 42.10526315789473,
+        "elims_per_life": 1.06,
+        "deaths_per_10_min": 6.88,
+        "playtime_share": 3.8092066927495214
+      },
+      {
+        "hero": "hanzo",
+        "time_played_sec": 7714,
+        "games_played": 15,
+        "games_won": 8,
+        "win_pct": 53.333333333333336,
+        "elims_per_life": 1.86,
+        "deaths_per_10_min": 8.17,
+        "playtime_share": 3.2106884208773825
+      },
+      {
+        "hero": "baptiste",
+        "time_played_sec": 7358,
+        "games_played": 14,
+        "games_won": 9,
+        "win_pct": 64.28571428571429,
+        "elims_per_life": 1.34,
+        "deaths_per_10_min": 7.5,
+        "playtime_share": 3.062515608091234
+      },
+      {
+        "hero": "junkrat",
+        "time_played_sec": 6353,
+        "games_played": 12,
+        "games_won": 8,
+        "win_pct": 66.66666666666666,
+        "elims_per_life": 1.75,
+        "deaths_per_10_min": 9.07,
+        "playtime_share": 2.6442187630067426
+      },
+      {
+        "hero": "illari",
+        "time_played_sec": 6289,
+        "games_played": 13,
+        "games_won": 9,
+        "win_pct": 69.23076923076923,
+        "elims_per_life": 3.26,
+        "deaths_per_10_min": 4.77,
+        "playtime_share": 2.6175809539665362
+      },
+      {
+        "hero": "lifeweaver",
+        "time_played_sec": 6225,
+        "games_played": 12,
+        "games_won": 7,
+        "win_pct": 58.333333333333336,
+        "elims_per_life": 1.56,
+        "deaths_per_10_min": 5.69,
+        "playtime_share": 2.59094314492633
+      },
+      {
+        "hero": "orisa",
+        "time_played_sec": 4869,
+        "games_played": 10,
+        "games_won": 6,
+        "win_pct": 60,
+        "elims_per_life": 3,
+        "deaths_per_10_min": 6.53,
+        "playtime_share": 2.026554565886956
+      },
+      {
+        "hero": "ashe",
+        "time_played_sec": 4532,
+        "games_played": 8,
+        "games_won": 6,
+        "win_pct": 75,
+        "elims_per_life": 2.81,
+        "deaths_per_10_min": 7.15,
+        "playtime_share": 1.8862898526596186
+      },
+      {
+        "hero": "ana",
+        "time_played_sec": 3327,
+        "games_played": 6,
+        "games_won": 3,
+        "win_pct": 50,
+        "elims_per_life": 1.21,
+        "deaths_per_10_min": 6.13,
+        "playtime_share": 1.3847498543244818
+      },
+      {
+        "hero": "sojourn",
+        "time_played_sec": 2964,
+        "games_played": 5,
+        "games_won": 1,
+        "win_pct": 20,
+        "elims_per_life": 1.82,
+        "deaths_per_10_min": 8.91,
+        "playtime_share": 1.233663531174561
+      },
+      {
+        "hero": "moira",
+        "time_played_sec": 2643,
+        "games_played": 6,
+        "games_won": 3,
+        "win_pct": 50,
+        "elims_per_life": 2.81,
+        "deaths_per_10_min": 5.9,
+        "playtime_share": 1.1000582702072754
+      },
+      {
+        "hero": "mei",
+        "time_played_sec": 2499,
+        "games_played": 4,
+        "games_won": 2,
+        "win_pct": 50,
+        "elims_per_life": 2.23,
+        "deaths_per_10_min": 7.44,
+        "playtime_share": 1.040123199866811
+      },
+      {
+        "hero": "reaper",
+        "time_played_sec": 2142,
+        "games_played": 4,
+        "games_won": 0,
+        "win_pct": 0,
+        "elims_per_life": 2.53,
+        "deaths_per_10_min": 8.4,
+        "playtime_share": 0.8915341713144095
+      },
+      {
+        "hero": "dva",
+        "time_played_sec": 1857,
+        "games_played": 3,
+        "games_won": 2,
+        "win_pct": 66.66666666666666,
+        "elims_per_life": 4.17,
+        "deaths_per_10_min": 5.82,
+        "playtime_share": 0.7729126779322402
+      },
+      {
+        "hero": "torbjorn",
+        "time_played_sec": 1770,
+        "games_played": 4,
+        "games_won": 2,
+        "win_pct": 50,
+        "elims_per_life": 2.48,
+        "deaths_per_10_min": 9.16,
+        "playtime_share": 0.7367019062682094
+      },
+      {
+        "hero": "freja",
+        "time_played_sec": 1736,
+        "games_played": 4,
+        "games_won": 2,
+        "win_pct": 50,
+        "elims_per_life": 1.27,
+        "deaths_per_10_min": 7.6,
+        "playtime_share": 0.7225505702155998
+      },
+      {
+        "hero": "winston",
+        "time_played_sec": 1704,
+        "games_played": 4,
+        "games_won": 2,
+        "win_pct": 50,
+        "elims_per_life": 3.26,
+        "deaths_per_10_min": 6.69,
+        "playtime_share": 0.7092316656954966
+      },
+      {
+        "hero": "genji",
+        "time_played_sec": 1615,
+        "games_played": 3,
+        "games_won": 2,
+        "win_pct": 66.66666666666666,
+        "elims_per_life": 1.25,
+        "deaths_per_10_min": 10.4,
+        "playtime_share": 0.6721884624989595
+      },
+      {
+        "hero": "wuyang",
+        "time_played_sec": 1335,
+        "games_played": 2,
+        "games_won": 1,
+        "win_pct": 50,
+        "elims_per_life": 1.06,
+        "deaths_per_10_min": 7.19,
+        "playtime_share": 0.5556480479480563
+      },
+      {
+        "hero": "junker-queen",
+        "time_played_sec": 1309,
+        "games_played": 2,
+        "games_won": 0,
+        "win_pct": 0,
+        "elims_per_life": 1.83,
+        "deaths_per_10_min": 10.54,
+        "playtime_share": 0.5448264380254724
+      },
+      {
+        "hero": "echo",
+        "time_played_sec": 1261,
+        "games_played": 3,
+        "games_won": 2,
+        "win_pct": 66.66666666666666,
+        "elims_per_life": 3.15,
+        "deaths_per_10_min": 6.18,
+        "playtime_share": 0.5248480812453176
+      },
+      {
+        "hero": "reinhardt",
+        "time_played_sec": 716,
+        "games_played": 2,
+        "games_won": 0,
+        "win_pct": 0,
+        "elims_per_life": 0.71,
+        "deaths_per_10_min": 11.74,
+        "playtime_share": 0.2980104886373096
+      },
+      {
+        "hero": "roadhog",
+        "time_played_sec": 687,
+        "games_played": 1,
+        "games_won": 1,
+        "win_pct": 100,
+        "elims_per_life": 8,
+        "deaths_per_10_min": 2.62,
+        "playtime_share": 0.28594023141596603
+      },
+      {
+        "hero": "zarya",
+        "time_played_sec": 674,
+        "games_played": 1,
+        "games_won": 0,
+        "win_pct": 0,
+        "elims_per_life": 1.27,
+        "deaths_per_10_min": 9.79,
+        "playtime_share": 0.2805294264546741
+      },
+      {
+        "hero": "dmon",
+        "time_played_sec": 612,
+        "games_played": 2,
+        "games_won": 2,
+        "win_pct": 100,
+        "elims_per_life": 11.33,
+        "deaths_per_10_min": 2.94,
+        "playtime_share": 0.25472404894697415
+      },
+      {
+        "hero": "cassidy",
+        "time_played_sec": 581,
+        "games_played": 1,
+        "games_won": 0,
+        "win_pct": 0,
+        "elims_per_life": 1.09,
+        "deaths_per_10_min": 11.36,
+        "playtime_share": 0.2418213601931241
+      },
+      {
+        "hero": "jetpack-cat",
+        "time_played_sec": 397,
+        "games_played": 1,
+        "games_won": 1,
+        "win_pct": 100,
+        "elims_per_life": 1.5,
+        "deaths_per_10_min": 6.04,
+        "playtime_share": 0.16523765920253058
+      },
+      {
+        "hero": "widowmaker",
+        "time_played_sec": 379,
+        "games_played": 1,
+        "games_won": 0,
+        "win_pct": 0,
+        "elims_per_life": 1.6,
+        "deaths_per_10_min": 7.93,
+        "playtime_share": 0.15774577540997253
+      },
+      {
+        "hero": "tracer",
+        "time_played_sec": 324,
+        "games_played": 0,
+        "games_won": 0,
+        "win_pct": 0,
+        "elims_per_life": 0.57,
+        "deaths_per_10_min": 12.97,
+        "playtime_share": 0.13485390826604512
+      }
+    ]
+  }
+]
