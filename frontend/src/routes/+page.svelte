@@ -1,18 +1,56 @@
 <script lang="ts">
 	import type { PageData } from './$types';
 	import type { Hero, Snapshot } from './+page';
+	import { ROLE_LABELS, roleOf, type RoleFilter } from '$lib/roles';
 
 	let { data }: { data: PageData } = $props();
 
 	type Mode = 'quickplay' | 'competitive';
 	type SortKey = keyof Hero;
 
+	const rankRoles = ['tank', 'damage', 'support', 'open'] as const;
+	const rankLabel = { tank: 'Tank', damage: 'DPS', support: 'Support', open: 'Open' };
+	const cap = (s: string) => s[0].toUpperCase() + s.slice(1);
+
 	let mode = $state<Mode>('quickplay');
+	let role = $state<RoleFilter>('all');
 	let sortKey = $state<SortKey>('time_played_sec');
 	let sortDesc = $state(true);
 
-	const players = $derived(data.snapshots.filter((s: Snapshot) => s.gamemode === mode));
-	const snapshotDate = $derived(data.snapshots[0]?.snapshot_date ?? '');
+	const roleFilters = Object.keys(ROLE_LABELS) as RoleFilter[];
+
+	const season = $derived(data.snapshots.find((s: Snapshot) => s.ranks?.season)?.ranks?.season);
+
+	// Per player: heroes narrowed to the selected role, plus totals recomputed
+	// from those heroes so the header numbers match the table. On "all" we
+	// keep the snapshot's own totals (they include time on unlisted heroes).
+	const players = $derived(
+		data.snapshots
+			.filter((s: Snapshot) => s.gamemode === mode)
+			.map((s: Snapshot) => {
+				if (role === 'all') return s;
+
+				const picked = s.heroes.filter((h) => roleOf(h.hero) === role);
+				const time = picked.reduce((n, h) => n + h.time_played_sec, 0);
+				const games = picked.reduce((n, h) => n + h.games_played, 0);
+				const won = picked.reduce((n, h) => n + h.games_won, 0);
+
+				return {
+					...s,
+					heroes: picked.map((h) => ({
+						...h,
+						playtime_share: time ? (h.time_played_sec / time) * 100 : 0
+					})),
+					total_time_sec: time,
+					total_games_played: games,
+					total_games_won: won,
+					total_win_pct: games ? (won / games) * 100 : 0
+				};
+			})
+	);
+	const snapshotDate = $derived(
+		data.snapshots.reduce((m, s) => (s.snapshot_date > m ? s.snapshot_date : m), '')
+	);
 
 	function setSort(key: SortKey) {
 		if (sortKey === key) sortDesc = !sortDesc;
@@ -26,7 +64,10 @@
 		return [...heroes].sort((a, b) => {
 			const av = a[sortKey];
 			const bv = b[sortKey];
-			const cmp = typeof av === 'number' && typeof bv === 'number' ? av - bv : String(av).localeCompare(String(bv));
+			const cmp =
+				typeof av === 'number' && typeof bv === 'number'
+					? av - bv
+					: String(av).localeCompare(String(bv));
 			return sortDesc ? -cmp : cmp;
 		});
 	}
@@ -72,9 +113,20 @@
 				<button role="tab" class:active={mode === 'quickplay'} onclick={() => (mode = 'quickplay')}>
 					Quick Play
 				</button>
-				<button role="tab" class:active={mode === 'competitive'} onclick={() => (mode = 'competitive')}>
-					Competitive
+				<button
+					role="tab"
+					class:active={mode === 'competitive'}
+					onclick={() => (mode = 'competitive')}
+				>
+					{season ? `Season ${season}` : 'Competitive'}
 				</button>
+			</div>
+			<div class="toggle" role="tablist">
+				{#each roleFilters as r (r)}
+					<button role="tab" class:active={role === r} onclick={() => (role = r)}>
+						{ROLE_LABELS[r]}
+					</button>
+				{/each}
 			</div>
 			<span class="date">snapshot {snapshotDate}</span>
 		</div>
@@ -87,6 +139,22 @@
 				<div>
 					<h2>{p.username} <span class="tag">#{p.battletag.split('-')[1]}</span></h2>
 					<p class="title">{p.title} · Endorsement {p.endorsement}</p>
+					{#if p.ranks}
+						<div class="ranks">
+							{#each rankRoles as r (r)}
+								{@const rk = p.ranks[r]}
+								{#if rk && (role === 'all' || role === r)}
+									<div class="rank" title="Season {p.ranks.season}">
+										<img class="rank-icon" src={rk.rank_icon} alt="" />
+										<div class="rank-text">
+											<span class="rank-role">{rankLabel[r]}</span>
+											<span class="rank-div">{cap(rk.division)} {rk.tier}</span>
+										</div>
+									</div>
+								{/if}
+							{/each}
+						</div>
+					{/if}
 				</div>
 				<div class="totals">
 					<div><b>{fmtTime(p.total_time_sec)}</b><small>played</small></div>
@@ -96,41 +164,48 @@
 				</div>
 			</div>
 
-			<div class="table-wrap">
-				<table>
-					<thead>
-						<tr>
-							{#each columns as c (c.key)}
-								<th class:sorted={sortKey === c.key} onclick={() => setSort(c.key)}>
-									{c.label}
-									{#if sortKey === c.key}{sortDesc ? ' ▼' : ' ▲'}{/if}
-								</th>
-							{/each}
-						</tr>
-					</thead>
-					<tbody>
-						{#each sorted(p.heroes) as h (h.hero)}
+			{#if p.heroes.length === 0}
+				<p class="empty">No {ROLE_LABELS[role].toLowerCase()} time in {mode}.</p>
+			{:else}
+				<div class="table-wrap">
+					<table>
+						<thead>
 							<tr>
-								<td class="hero">{fmtHero(h.hero)}</td>
-								<td>{fmtTime(h.time_played_sec)}</td>
-								<td>
-									<div class="bar-cell">
-										<span class="bar" style="width: {h.playtime_share}%"></span>
-										<span>{pct(h.playtime_share)}</span>
-									</div>
-								</td>
-								<td>{h.games_played}</td>
-								<td>{h.games_won}</td>
-								<td class:good={h.win_pct >= 55 && h.games_played >= 5} class:bad={h.win_pct < 45 && h.games_played >= 5}>
-									{pct(h.win_pct)}
-								</td>
-								<td>{h.elims_per_life.toFixed(2)}</td>
-								<td>{h.deaths_per_10_min.toFixed(2)}</td>
+								{#each columns as c (c.key)}
+									<th class:sorted={sortKey === c.key} onclick={() => setSort(c.key)}>
+										{c.label}
+										{#if sortKey === c.key}{sortDesc ? ' ▼' : ' ▲'}{/if}
+									</th>
+								{/each}
 							</tr>
-						{/each}
-					</tbody>
-				</table>
-			</div>
+						</thead>
+						<tbody>
+							{#each sorted(p.heroes) as h (h.hero)}
+								<tr>
+									<td class="hero">{fmtHero(h.hero)}</td>
+									<td>{fmtTime(h.time_played_sec)}</td>
+									<td>
+										<div class="bar-cell">
+											<span class="bar" style="width: {h.playtime_share}%"></span>
+											<span>{pct(h.playtime_share)}</span>
+										</div>
+									</td>
+									<td>{h.games_played}</td>
+									<td>{h.games_won}</td>
+									<td
+										class:good={h.win_pct >= 55 && h.games_played >= 5}
+										class:bad={h.win_pct < 45 && h.games_played >= 5}
+									>
+										{pct(h.win_pct)}
+									</td>
+									<td>{h.elims_per_life.toFixed(2)}</td>
+									<td>{h.deaths_per_10_min.toFixed(2)}</td>
+								</tr>
+							{/each}
+						</tbody>
+					</table>
+				</div>
+			{/if}
 		</section>
 	{/each}
 </main>
@@ -161,6 +236,7 @@
 	}
 	.controls {
 		display: flex;
+		flex-wrap: wrap;
 		align-items: center;
 		gap: 12px;
 	}
@@ -178,6 +254,7 @@
 		border-radius: 6px;
 		cursor: pointer;
 		font-weight: 600;
+		white-space: nowrap;
 	}
 	.toggle button.active {
 		background: #f99e1a;
@@ -186,6 +263,40 @@
 	.date {
 		color: #888;
 		font-size: 0.85rem;
+		white-space: nowrap;
+	}
+
+	.ranks {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 16px;
+		margin-top: 8px;
+	}
+	.rank {
+		display: flex;
+		align-items: center;
+		gap: 6px;
+	}
+	.rank-icon {
+		display: block;
+		width: 28px;
+		height: 28px;
+		flex-shrink: 0;
+	}
+	.rank-text {
+		display: flex;
+		flex-direction: column;
+		line-height: 1.15;
+	}
+	.rank-role {
+		font-size: 0.65rem;
+		color: #888;
+		text-transform: uppercase;
+		letter-spacing: 0.05em;
+	}
+	.rank-div {
+		font-size: 0.85rem;
+		font-weight: 600;
 	}
 	.player {
 		background: #1f2027;
@@ -238,6 +349,12 @@
 		text-transform: uppercase;
 		letter-spacing: 0.05em;
 	}
+	.empty {
+		margin: 0;
+		padding: 16px;
+		color: #888;
+		font-size: 0.9rem;
+	}
 	.table-wrap {
 		overflow-x: auto;
 	}
@@ -270,6 +387,22 @@
 	th.sorted {
 		color: #f99e1a;
 	}
+
+	th:first-child,
+	td.hero {
+		position: sticky;
+		left: 0;
+		z-index: 1;
+	}
+	th:first-child {
+		background: #23242c;
+	}
+	td.hero {
+		background: #1f2027;
+	}
+	tbody tr:nth-child(even) td.hero {
+		background: #1a1b22;
+	}
 	tbody tr:nth-child(even) {
 		background: #1a1b22;
 	}
@@ -297,10 +430,37 @@
 		color: #f26b6b;
 	}
 	@media (max-width: 640px) {
+		main {
+			padding: 16px 12px 48px;
+		}
+		header {
+			flex-direction: column;
+			align-items: stretch;
+		}
+		.controls {
+			flex-direction: column;
+			align-items: stretch;
+			gap: 8px;
+		}
+		.toggle {
+			display: flex;
+		}
+		.toggle button {
+			flex: 1;
+			padding: 8px 6px;
+		}
+		.date {
+			align-self: flex-end;
+			font-size: 0.75rem;
+		}
 		.totals {
 			margin-left: 0;
 			width: 100%;
 			justify-content: space-between;
+		}
+		th,
+		td {
+			padding: 8px;
 		}
 	}
 </style>

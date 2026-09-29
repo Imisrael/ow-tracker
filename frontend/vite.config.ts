@@ -1,7 +1,7 @@
 import tailwindcss from '@tailwindcss/vite';
 import { defineConfig } from 'vitest/config';
 import { playwright } from '@vitest/browser-playwright';
-import adapter from '@sveltejs/adapter-auto';
+import adapter from '@sveltejs/adapter-static';
 import { sveltekit } from '@sveltejs/kit/vite';
 
 export default defineConfig({
@@ -26,6 +26,12 @@ export default defineConfig({
 			}
 		})
 	],
+    server: {
+        host: true,
+        fs: {
+            allow: ['../backend/output'],
+        },
+    },
 	test: {
 		expect: { requireAssertions: true },
 		projects: [

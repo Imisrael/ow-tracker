@@ -15,10 +15,10 @@ const (
 	GABE    = "ElGavilan-11546"
 	MIKEQ   = "MQniverse-1459"
 	GEORGE  = "FISTLORDE-1745"
-	ANDY    = "MI1FHUNT3R-1355"
+	ANDY    = "Mi1fhunt3r-1355"
 )
 
-var Players = []string{IZZY, MIKEQ, GEORGE}
+var Players = []string{IZZY, MIKEQ, GEORGE, ANDY, GABE}
 var GameModes = []string{"competitive", "quickplay"}
 var Platforms = []string{"console", "pc"}
 

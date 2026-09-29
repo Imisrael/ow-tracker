@@ -18,6 +18,7 @@ type Summary struct {
 	Username    string      `json:"username"`
 	Avatar      string      `json:"avatar"`
 	Title       string      `json:"title"`
+    Competitive *SummaryCompetitive `json:"competitive"`	
 	Endorsement Endorsement `json:"endorsement"`
 	// Unix seconds. When OverFast last scraped the profile, not when we fetched.
 	LastUpdatedAt int64 `json:"last_updated_at"`
@@ -25,6 +26,26 @@ type Summary struct {
 
 type Endorsement struct {
 	Level int `json:"level"`
+}
+
+type SummaryCompetitive struct {
+	PC      *Ranks `json:"pc"`
+	Console *Ranks `json:"console"`
+}
+
+type Ranks struct {
+	Season  int       `json:"season"`
+	Tank    *RoleRank `json:"tank"`
+	Damage  *RoleRank `json:"damage"`
+	Support *RoleRank `json:"support"`
+	Open    *RoleRank `json:"open"`
+}
+
+type RoleRank struct {
+	Division string `json:"division"`
+	Tier     int    `json:"tier"`
+	RankIcon string `json:"rank_icon"`
+	TierIcon string `json:"tier_icon"`
 }
 
 type Stats struct {
@@ -74,6 +95,7 @@ type PlayerRow struct {
 	Avatar           string    `json:"avatar"`
 	Title            string    `json:"title"`
 	Endorsement      int       `json:"endorsement"`
+	Ranks            *Ranks `json:"ranks,omitempty"`
 	Gamemode         string    `json:"gamemode"`
 	SnapshotDate     string    `json:"snapshot_date"`
 	TotalTimeSec     int       `json:"total_time_sec"`
@@ -152,6 +174,15 @@ func Parse(raw []byte, battletag, platform, gamemode, snapshotDate string) (*Pla
 		Endorsement:  p.Summary.Endorsement.Level,
 		Gamemode:     gamemode,
 		SnapshotDate: snapshotDate,
+	}
+
+
+	if gamemode == "competitive" && p.Summary.Competitive != nil {
+		if platform == "console" {
+			row.Ranks = p.Summary.Competitive.Console
+		} else {
+			row.Ranks = p.Summary.Competitive.PC
+		}
 	}
 
 	// Totals come from the special "all-heroes" key.

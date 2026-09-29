@@ -1,7 +1,11 @@
 import type { PageLoad } from './$types';
-import snapshots from '$lib/data/latest.json';
+import snapshots from '../../../backend/output/latest.json';
 
-export const prerender = true;
+
+
+export type RoleRank = { division: string; tier: number; rank_icon: string; tier_icon: string };
+export type Ranks = { season: number; tank: RoleRank | null; damage: RoleRank | null; support: RoleRank | null; open: RoleRank | null };
+
 
 export type Hero = {
 	hero: string;
@@ -27,7 +31,9 @@ export type Snapshot = {
 	total_games_won: number;
 	total_win_pct: number;
 	heroes: Hero[];
+    ranks?: Ranks;
 };
+
 
 export const load: PageLoad = () => {
 	return { snapshots: snapshots as Snapshot[] };
