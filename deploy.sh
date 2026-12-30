@@ -4,7 +4,7 @@ export PATH="/home/israel/.nvm/versions/node/v24.19.0/bin:$PATH"
 ROOT=/home/israel/development/ow-tracker
 
 cd "$ROOT/backend"
-/home/israel/development/ow-tracker/backend/bin/fetcher -data /home/israel/development/ow-tracker/backend/data      # add whatever flags you normally pass
+./bin/fetcher -data ./data || echo "fetch had failures, continuing with last good snapshots"
 
 # loader exits 1 on partial failures (one player borked), 2 on fatal.
 # Deploy on partial, bail on fatal.

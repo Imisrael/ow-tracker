@@ -36,6 +36,7 @@ const damage = [
 	'freja',
 	'genji',
 	'hanzo',
+	'hudson',
 	'junkrat',
 	'mei',
 	'pharah',
@@ -43,7 +44,6 @@ const damage = [
     'shion',
 	'sojourn',
 	'soldier-76',
-	'sombra',
 	'symmetra',
 	'torbjorn',
 	'tracer',
@@ -55,6 +55,7 @@ const support = [
 	'ana',
 	'baptiste',
 	'brigitte',
+	'doctrine',
 	'illari',
     'jetpack-cat',
 	'juno',
@@ -64,6 +65,7 @@ const support = [
 	'mercy',
 	'mizuki',
     'moira',
+	'sombra',
 	'wuyang',
 	'zenyatta'
 ];

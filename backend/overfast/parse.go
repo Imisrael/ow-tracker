@@ -18,14 +18,10 @@ type Summary struct {
 	Username    string      `json:"username"`
 	Avatar      string      `json:"avatar"`
 	Title       string      `json:"title"`
-    Competitive *SummaryCompetitive `json:"competitive"`	
 	Endorsement Endorsement `json:"endorsement"`
 	// Unix seconds. When OverFast last scraped the profile, not when we fetched.
-	LastUpdatedAt int64 `json:"last_updated_at"`
-}
-
-type Endorsement struct {
-	Level int `json:"level"`
+	LastUpdatedAt int64               `json:"last_updated_at"`
+	Competitive   *SummaryCompetitive `json:"competitive"`
 }
 
 type SummaryCompetitive struct {
@@ -46,6 +42,10 @@ type RoleRank struct {
 	Tier     int    `json:"tier"`
 	RankIcon string `json:"rank_icon"`
 	TierIcon string `json:"tier_icon"`
+}
+
+type Endorsement struct {
+	Level int `json:"level"`
 }
 
 type Stats struct {
@@ -78,13 +78,25 @@ type Stat struct {
 // ---------- flat shape the frontend consumes ----------
 
 type HeroRow struct {
-	Hero           string  `json:"hero"`
-	TimePlayedSec  int     `json:"time_played_sec"`
-	GamesPlayed    int     `json:"games_played"`
-	GamesWon       int     `json:"games_won"`
-	WinPct         float64 `json:"win_pct"` // computed, not the API's field
-	ElimsPerLife   float64 `json:"elims_per_life"`
-	DeathsPer10Min float64 `json:"deaths_per_10_min"`
+	Hero               string  `json:"hero"`
+	TimePlayedSec      int     `json:"time_played_sec"`
+	GamesPlayed        int     `json:"games_played"`
+	GamesWon           int     `json:"games_won"`
+	WinPct             float64 `json:"win_pct"` // computed, not the API's field
+	ElimsPerLife       float64 `json:"elims_per_life"`
+	DeathsPer10Min     float64 `json:"deaths_per_10_min"`
+	DamagePer10Min     float64 `json:"damage_per_10_min"`
+	HealingPer10Min    float64 `json:"healing_per_10_min"`
+	FinalBlowsPer10Min float64 `json:"final_blows_per_10_min"`
+	SoloKillsPer10Min  float64 `json:"solo_kills_per_10_min"`
+	ElimsPer10Min      float64 `json:"elims_per_10_min"`
+	OffAssistsPer10Min float64 `json:"off_assists_per_10_min"` // supports only
+	DefAssistsPer10Min float64 `json:"def_assists_per_10_min"` // supports only
+	// Seconds per 10 minutes played.
+	ObjTimePer10Min    float64 `json:"obj_time_per_10_min"`
+	ObjContestPer10Min float64 `json:"obj_contest_per_10_min"`
+	OnFirePer10Min     float64 `json:"on_fire_per_10_min"`
+	WeaponAccuracy     float64 `json:"weapon_accuracy"` // percent, 0-100; 0 = no weapon stat
 	// Share of this player's total playtime in this gamemode. The one-trick index.
 	PlaytimeShare float64 `json:"playtime_share"`
 }
@@ -95,7 +107,7 @@ type PlayerRow struct {
 	Avatar           string    `json:"avatar"`
 	Title            string    `json:"title"`
 	Endorsement      int       `json:"endorsement"`
-	Ranks            *Ranks `json:"ranks,omitempty"`
+	Platform         string    `json:"platform"` // "console" or "pc"
 	Gamemode         string    `json:"gamemode"`
 	SnapshotDate     string    `json:"snapshot_date"`
 	TotalTimeSec     int       `json:"total_time_sec"`
@@ -103,6 +115,7 @@ type PlayerRow struct {
 	TotalGamesWon    int       `json:"total_games_won"`
 	TotalWinPct      float64   `json:"total_win_pct"`
 	Heroes           []HeroRow `json:"heroes"`
+	Ranks            *Ranks    `json:"ranks,omitempty"`
 }
 
 // ---------- extraction ----------
@@ -129,6 +142,16 @@ func statValue(cats []StatCategory, category, key string) (float64, bool) {
 // a missing games_won means zero wins, not unknown.
 func pick(cats []StatCategory, category, key string) float64 {
 	v, _ := statValue(cats, category, key)
+	return v
+}
+
+// accuracy normalises weapon_accuracy to 0-100. Blizzard has reported it
+// both as a whole percent and as a fraction over the years; anything at or
+// below 1 is treated as a fraction.
+func accuracy(v float64) float64 {
+	if v > 0 && v <= 1 {
+		return v * 100
+	}
 	return v
 }
 
@@ -172,10 +195,11 @@ func Parse(raw []byte, battletag, platform, gamemode, snapshotDate string) (*Pla
 		Avatar:       p.Summary.Avatar,
 		Title:        p.Summary.Title,
 		Endorsement:  p.Summary.Endorsement.Level,
+		Platform:     platform,
 		Gamemode:     gamemode,
 		SnapshotDate: snapshotDate,
+		Heroes:       []HeroRow{}, // empty, not null, in the JSON
 	}
-
 
 	if gamemode == "competitive" && p.Summary.Competitive != nil {
 		if platform == "console" {
@@ -201,12 +225,23 @@ func Parse(raw []byte, battletag, platform, gamemode, snapshotDate string) (*Pla
 		}
 
 		h := HeroRow{
-			Hero:           hero,
-			TimePlayedSec:  int(pick(cats, "game", "time_played")),
-			GamesPlayed:    int(pick(cats, "game", "games_played")),
-			GamesWon:       int(pick(cats, "game", "games_won")),
-			ElimsPerLife:   pick(cats, "average", "eliminations_per_life"),
-			DeathsPer10Min: pick(cats, "average", "deaths_avg_per_10_min"),
+			Hero:               hero,
+			TimePlayedSec:      int(pick(cats, "game", "time_played")),
+			GamesPlayed:        int(pick(cats, "game", "games_played")),
+			GamesWon:           int(pick(cats, "game", "games_won")),
+			ElimsPerLife:       pick(cats, "average", "eliminations_per_life"),
+			DeathsPer10Min:     pick(cats, "average", "deaths_avg_per_10_min"),
+			DamagePer10Min:     pick(cats, "average", "hero_damage_done_avg_per_10_min"),
+			HealingPer10Min:    pick(cats, "average", "healing_done_avg_per_10_min"),
+			FinalBlowsPer10Min: pick(cats, "average", "final_blows_avg_per_10_min"),
+			SoloKillsPer10Min:  pick(cats, "average", "solo_kills_avg_per_10_min"),
+			ElimsPer10Min:      pick(cats, "average", "eliminations_avg_per_10_min"),
+			OffAssistsPer10Min: pick(cats, "assists", "offensive_assists_avg_per_10_min"),
+			DefAssistsPer10Min: pick(cats, "assists", "defensive_assists_avg_per_10_min"),
+			ObjTimePer10Min:    pick(cats, "average", "objective_time_avg_per_10_min"),
+			ObjContestPer10Min: pick(cats, "average", "obj_contest_time_avg_per_10_min"),
+			OnFirePer10Min:     pick(cats, "average", "time_spent_on_fire_avg_per_10_min"),
+			WeaponAccuracy:     accuracy(pick(cats, "combat", "weapon_accuracy")),
 		}
 
 		// Computed, NOT the API's win_percentage field. That field is wrong:
